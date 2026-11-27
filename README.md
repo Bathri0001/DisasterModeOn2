@@ -24,8 +24,6 @@ DisasterModeOn2 is an Android-based disaster management and early-warning ecosys
     *   Android Geocoder (Geo-intelligence)
     *   Text-to-Speech (Accessibility)
 
-## 📸 Screenshots
-*(Add your app screenshots here)*
 
 ## 🚀 Getting Started
 
