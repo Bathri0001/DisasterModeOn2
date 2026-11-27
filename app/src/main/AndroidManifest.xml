@@ -20,10 +20,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DisasterModeOn">
 
-        <!-- Google Maps API Key Placeholder -->
+        <!-- Google Maps API Key -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="YOUR_GOOGLE_MAPS_API_KEY"/>
+            android:value="AIzaSyD1i24al3xInr-tejkTN-0tPICBBh5Dne4"/>
 
         <!-- Main Launcher -->
         <activity android:name=".MainActivity"
